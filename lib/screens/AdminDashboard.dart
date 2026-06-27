@@ -137,7 +137,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             ],
           ),
           const SizedBox(height: 16),
-          ...recentReports.map((report) => _buildRecentReportItem(report)).toList(),
+          ...recentReports.map((report) => _buildRecentReportItem(report)),
         ],
       ),
     );

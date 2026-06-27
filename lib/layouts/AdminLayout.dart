@@ -232,7 +232,7 @@ class _AdminLayoutState extends State<AdminLayout> {
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                       minimumSize: const Size(double.infinity, 48),
                     ).copyWith(
-                      overlayColor: MaterialStateProperty.all(Colors.red.shade600),
+                      overlayColor: WidgetStateProperty.all(Colors.red.shade600),
                     ),
                   )
                 ],
